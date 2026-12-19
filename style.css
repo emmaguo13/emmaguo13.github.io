@@ -74,16 +74,15 @@ body {
 #header {
   margin: 20px 0 0 0;
   z-index: 1;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  height: auto;
+  min-height: 40px;
 }
 
-.nav-link,
-.nav-link a:visited {
-  padding: 20px;
-  font-size: 13px;
-  margin-right: 20px;
+.nav-link {
+  white-space: nowrap;
+  font-size: clamp(11px, 3.5vw, 13px);
   font-weight: 700;
   letter-spacing: 0.5px;
 }
@@ -442,11 +441,6 @@ i:hover {
     padding-top: 30px;
   }
   
-  .nav-link {
-    padding: 14px;
-    margin-right: 8px;
-  }
-  
   .about {
     padding-top: 12px;
   }
@@ -475,11 +469,6 @@ i:hover {
     padding-top: 25px;
   }
   
-  .nav-link {
-    padding: 15px;
-    margin-right: 12px;
-  }
-  
   .about {
     padding-top: 8px;
   }
@@ -502,11 +491,6 @@ i:hover {
   
   #home {
     padding-top: 15px;
-  }
-  
-  .nav-link {
-    padding: 10px;
-    margin-right: 8px;
   }
   
   .about {
@@ -536,11 +520,6 @@ i:hover {
   
   #home {
     padding-top: 12px;
-  }
-  
-  .nav-link {
-    padding: 8px;
-    margin-right: 6px;
   }
   
   .about {
