@@ -7,13 +7,11 @@ body {
   min-height: 100vh;
   min-height: 100svh;
   margin-inline: auto;
-  /* Keep the nav at the same height regardless of the page length. */
-  padding-block: clamp(32px, 50vh - 200px, 240px) 32px;
-  padding-block-start: clamp(32px, 50svh - 200px, 240px);
+  padding-block: 24px 32px;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  gap: clamp(28px, 6vh, 48px);
+  gap: clamp(40px, 50svh - 180px, 248px);
 }
 
 #header {
@@ -388,8 +386,7 @@ i:hover {
 
 @media only screen and (max-width: 768px) {
   #main {
-    padding-block-start: clamp(32px, 9svh, 88px);
-    gap: 32px;
+    gap: clamp(32px, 8svh, 72px);
   }
 
   #home {
