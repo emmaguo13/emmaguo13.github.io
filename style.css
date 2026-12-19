@@ -7,12 +7,13 @@ body {
   min-height: 100vh;
   min-height: 100svh;
   margin-inline: auto;
-  padding-block: 32px;
+  /* Keep the nav at the same height regardless of the page length. */
+  padding-block: clamp(32px, 50vh - 200px, 240px) 32px;
+  padding-block-start: clamp(32px, 50svh - 200px, 240px);
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  gap: clamp(28px, 6vh, 56px);
+  gap: clamp(28px, 6vh, 48px);
 }
 
 #header {
@@ -386,6 +387,11 @@ i:hover {
 }
 
 @media only screen and (max-width: 768px) {
+  #main {
+    padding-block-start: clamp(32px, 9svh, 88px);
+    gap: 32px;
+  }
+
   #home {
     padding-top: 30px;
   }
@@ -447,57 +453,5 @@ i:hover {
   }
   100% {
     background-position: 0% 50%;
-  }
-}
-
-.fade-in {
-  animation: fadeIn ease 5s;
-  -webkit-animation: fadeIn ease 5s;
-  -moz-animation: fadeIn ease 5s;
-  -o-animation: fadeIn ease 5s;
-  -ms-animation: fadeIn ease 5s;
-}
-@keyframes fadeIn {
-  0% {
-    opacity: 0;
-  }
-  100% {
-    opacity: 1;
-  }
-}
-
-@-moz-keyframes fadeIn {
-  0% {
-    opacity: 0;
-  }
-  100% {
-    opacity: 1;
-  }
-}
-
-@-webkit-keyframes fadeIn {
-  0% {
-    opacity: 0;
-  }
-  100% {
-    opacity: 1;
-  }
-}
-
-@-o-keyframes fadeIn {
-  0% {
-    opacity: 0;
-  }
-  100% {
-    opacity: 1;
-  }
-}
-
-@-ms-keyframes fadeIn {
-  0% {
-    opacity: 0;
-  }
-  100% {
-    opacity: 1;
   }
 }
